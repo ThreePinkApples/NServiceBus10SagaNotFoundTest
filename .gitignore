@@ -9,7 +9,6 @@
 # User-specific files
 *.rsuser
 *.suo
-*.user
 *.userosscache
 *.sln.docstates
 
@@ -480,3 +479,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+**/appsettings.Local.json
+.learningtransport/**

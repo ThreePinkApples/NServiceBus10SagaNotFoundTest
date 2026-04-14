@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "LaunchSolution",
+    "Projects": [
+      {
+        "Path": "TestProjectA\\TestProjectA.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TestProjectB\\TestProjectB.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

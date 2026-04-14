@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="MessageContracts/MessageContracts.csproj" />
+  <Project Path="TestProjectA/TestProjectA.csproj" Id="8193ac8a-5fbd-473c-af50-aa8edf29d309" />
+  <Project Path="TestProjectB/TestProjectB.csproj" Id="fab76e1e-ad04-455d-b74c-71c04bf93da2" />
+</Solution>
