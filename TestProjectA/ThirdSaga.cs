@@ -8,7 +8,7 @@ public class ThirdSaga : Saga<ThirdSagaData>,
 {
     protected override void ConfigureHowToFindSaga(SagaPropertyMapper<ThirdSagaData> mapper)
     {
-        mapper.ConfigureNotFoundHandler<SharedSagaNotFoundHandler>();
+        mapper.ConfigureNotFoundHandler<SharedSagaNotFoundHandler<ThirdSaga>>();
         mapper.MapSaga(saga => saga.CorrelationToken)
             .ToMessage<StartThirdSaga>(message => message.CorrelationToken)
             .ToMessage<SharedSagaReply>(message => message.CorrelationToken);

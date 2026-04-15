@@ -8,7 +8,7 @@ public class FirstSaga : Saga<FirstSagaData>,
 {
     protected override void ConfigureHowToFindSaga(SagaPropertyMapper<FirstSagaData> mapper)
     {
-        mapper.ConfigureNotFoundHandler<SharedSagaNotFoundHandler>();
+        mapper.ConfigureNotFoundHandler<SharedSagaNotFoundHandler<FirstSaga>>();
         mapper.MapSaga(saga => saga.WorkflowId)
             .ToMessage<StartFirstSaga>(message => message.WorkflowId)
             .ToMessage<SharedSagaReply>(message => message.CorrelationToken);
